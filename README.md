@@ -7,6 +7,8 @@ Hotel Templater is a small **hotel / B&B / rental property booking system**. It 
 - Take payments in **Stripe test mode**.
 
 The project is split into two apps that you can deploy together or separately.
+- [HotelTemplater_Client](https://github.com/AitorSantaeugenia/Hotel-Templater-v1.0.0/tree/master/HotelTemplater_Client).
+- [HotelTemplater_Server](https://github.com/AitorSantaeugenia/Hotel-Templater-v1.0.0/tree/master/HotelTemplater_Server).
 
 <p align="center">
   <img src="HotelTemplater_Client/public/images/HotelTemplater.png" alt="Hotel Templater screenshot" width="800" />
@@ -15,7 +17,7 @@ The project is split into two apps that you can deploy together or separately.
 ### Client (React frontend)
 
 Folder: `HotelTemplater_Client`  
-More details: see the client README at `HotelTemplater_Client/README.md`.
+More details: see the client README at `HotelTemplater_Client/README.md` and the GitHub folder at [HotelTemplater_Client](https://github.com/AitorSantaeugenia/Hotel-Templater-v1.0.0/tree/master/HotelTemplater_Client).
 
 Key points:
 
@@ -29,7 +31,7 @@ Key points:
 ### Server (Node / Express API)
 
 Folder: `HotelTemplater_Server`  
-More details: see the server README at `HotelTemplater_Server/README.md`.
+More details: see the server README at `HotelTemplater_Server/README.md` and the GitHub folder at [HotelTemplater_Server](https://github.com/AitorSantaeugenia/Hotel-Templater-v1.0.0/tree/master/HotelTemplater_Server).
 
 Key points:
 
