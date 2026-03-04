@@ -1,0 +1,295 @@
+/* Classes for Habitaciones */
+.habitacionesDiv__Container{
+	padding:40px;
+	background-color: #f8f9fa;
+}
+
+.marginBottom{
+	margin-bottom:20px !important;
+	min-width: 800px;
+	max-width: 800px;
+	margin: 0 auto;
+}
+
+.noDecoration{
+	text-decoration: none;
+	color:black;
+}
+
+.noDecoration:hover{
+	text-decoration: none;
+	color:black;
+}
+
+.card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    border: none;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.card-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.card-text {
+    color: #6c757d;
+}
+
+.badge {
+    font-weight: 500;
+    padding: 0.5em 0.75em;
+}
+
+.btn-primary {
+    background-color: #3498db;
+    border-color: #3498db;
+    padding: 0.5rem 1.5rem;
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-primary:hover {
+    background-color: #2980b9;
+    border-color: #2980b9;
+    transform: translateY(-2px);
+}
+
+.badge.bg-info {
+    background-color: #e8f4f8 !important;
+    color: #3498db !important;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+}
+
+.badge.bg-info:hover {
+    background-color: #d1e9f2 !important;
+}
+
+@media (max-width: 768px) {
+    .habitacionesDiv__Container {
+        padding: 20px;
+    }
+    
+    .card-img-top {
+        height: 180px;
+    }
+    
+    .card-body {
+        padding: 1rem;
+    }
+}
+
+.habitaciones-container {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.habitaciones-container h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: white;
+}
+
+.room-types-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.room-type-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    cursor: pointer;
+    border: 2px solid transparent;
+    outline: none;
+}
+
+.room-type-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(33, 37, 41, 0.15), 0 0 0 1px rgba(231, 76, 60, 0.2);
+    border-color: rgba(231, 76, 60, 0.35);
+}
+
+.room-type-card:focus {
+    border-color: rgba(231, 76, 60, 0.5);
+    box-shadow: 0 8px 16px rgba(33, 37, 41, 0.12);
+}
+
+.room-type-image {
+    position: relative;
+    height: 200px;
+    overflow: hidden;
+}
+
+.room-type-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.status {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    color: white;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.status.available {
+    background-color: #28a745;
+}
+
+.status.occupied {
+    background-color: #ffc107;
+}
+
+.status.maintenance {
+    background-color: #dc3545;
+}
+
+.status.cleaning {
+    background-color: #17a2b8;
+}
+
+.status.reserved {
+    background-color: #9b59b6;
+}
+
+.room-type-info {
+    padding: 1.5rem;
+}
+
+.room-type-info h2 {
+    margin: 0 0 1rem 0;
+    color: #333;
+}
+
+.description {
+    color: #666;
+    margin-bottom: 1rem;
+    line-height: 1.5;
+}
+
+.room-details {
+    margin-bottom: 1rem;
+}
+
+.room-details p {
+    margin: 0.5rem 0;
+    color: #555;
+}
+
+.room-details strong {
+    color: #333;
+}
+
+.status-inline {
+    display: inline-block;
+    padding: 0.2em 0.5em;
+    border-radius: 4px;
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+.status-inline.available { background: #d4edda; color: #155724; }
+.status-inline.occupied { background: #fff3cd; color: #856404; }
+.status-inline.maintenance { background: #f8d7da; color: #721c24; }
+
+.status-hint {
+    font-size: 0.85rem;
+    color: #999;
+    font-weight: normal;
+}
+
+.amenities {
+    margin-bottom: 1rem;
+}
+
+.amenities h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+    color: #333;
+}
+
+.amenities ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.amenities li {
+    background-color: #f8f9fa;
+    padding: 0.25rem 0.75rem;
+    border-radius: 15px;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.price {
+    margin-bottom: 1rem;
+    text-align: right;
+}
+
+.price p {
+    margin: 0;
+    color: #666;
+}
+
+.price strong {
+    color: #28a745;
+    font-size: 1.2rem;
+}
+
+.book-button {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.book-button:hover {
+    background-color: #0056b3;
+}
+
+.loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+    font-size: 1.2rem;
+    color: #666;
+}

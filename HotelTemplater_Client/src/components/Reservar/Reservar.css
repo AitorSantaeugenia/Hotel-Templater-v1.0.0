@@ -1,0 +1,158 @@
+/* Classes for Reservar */
+.reservar__divContainer{
+	background-color: rgb(33,37,41);
+	padding:10px;
+	color:white;
+	display:flex;
+	justify-content:center;
+}
+
+.reservar__bigText{
+	font-size:50px;
+}
+
+.reservar__bigText a{
+	text-decoration: none;
+	color:white;
+}
+
+.reservar__bigText a:hover{
+	text-decoration: none;
+	color:white;
+}
+
+.reservar__smallText{
+	display:flex;
+	flex-direction: column;
+	justify-content:center;
+	text-align: left;
+	margin-left:20px;
+}
+
+.yesPointer{
+	cursor:pointer;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.booking-section {
+  animation: fadeIn 1s ease-out;
+}
+
+.booking-form {
+  animation: slideIn 0.8s ease-out;
+}
+
+.feature-card {
+  animation: fadeIn 0.8s ease-out;
+  animation-fill-mode: both;
+}
+
+.feature-card:nth-child(1) {
+  animation-delay: 0.2s;
+}
+
+.feature-card:nth-child(2) {
+  animation-delay: 0.4s;
+}
+
+.feature-card:nth-child(3) {
+  animation-delay: 0.6s;
+}
+
+/* Custom select styling */
+select {
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  background-size: 1em;
+  padding-right: 2.5rem;
+}
+
+/* Date input styling */
+input[type="date"] {
+  color: #495057;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  opacity: 0.6;
+  cursor: pointer;
+}
+
+/* Number input styling */
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .booking-form {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .feature-card {
+    padding: 1.5rem;
+  }
+}
+
+/* Hover effects */
+.form-group:hover .icon-wrapper {
+  color: #e74c3c;
+}
+
+.form-input:hover {
+  border-color: #e74c3c;
+}
+
+/* Focus states */
+.form-input:focus + .icon-wrapper {
+  color: #e74c3c;
+}
+
+/* Loading state for button */
+.search-button:disabled {
+  background: #95a5a6;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Error state for inputs */
+.form-input.error {
+  border-color: #e74c3c;
+}
+
+.error-message {
+  color: #e74c3c;
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}

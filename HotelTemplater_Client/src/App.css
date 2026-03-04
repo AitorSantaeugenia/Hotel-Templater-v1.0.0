@@ -1,0 +1,157 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Own classes */
+.flexDisplay{
+  display: flex;
+  align-items: center;
+}
+
+.maxInputWidth{
+  min-width: 500px;
+  max-width: 500px;
+  margin-bottom:5px;
+}
+
+.dashboardDiv__container2{
+  width:80vw;
+  margin:0 auto;
+
+}
+
+.text-center2{
+  text-align: center;
+  display:flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center
+}
+
+.flexRow{
+  display:flex;
+}
+
+.text-left{
+  text-align: left;
+  min-width: 150px;
+  max-width: 150px;
+  font-weight: bold;
+}
+
+.margin-topSmall{
+  margin-top:10px;
+}
+
+.dashboardDiv__h1{
+  padding:40px;
+}
+
+.flexRowLeft{
+  text-align: right;
+}
+
+.imgAvatarProfile{
+  max-width: 80px;
+  min-width: 80px;
+  border-radius:80px;
+}
+
+.dashboardDivUsers__container h1{
+  padding:50px;
+  
+
+}
+
+.tableDashboardUsers{
+  max-width: 80%;
+  min-width: 80%;
+  margin:0 auto;
+  margin-bottom:50px !important;
+}
+
+.margin50__bottom{
+  margin-bottom:50px;
+}
+
+.imagenDashboardTienda{
+  min-width:350px;
+  max-width:350px;
+}
+
+.hidden{
+	display:none;
+}
+
+.marginBottomMed{
+  margin-bottom:20px;
+}
+.margin50__top{
+  margin-top:50px;
+}
+
+.btn-primary{
+  color: white !important;
+  background-color:#e74c3c !important;
+  margin-top:10px;
+}
+
+.btn-primary:hover{
+  background: #c0392b !important;
+    -webkit-transform: translateY(-2px);
+    -ms-transform: translateY(-2px);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(231, 76, 60, 0.3);
+}
+
+.marginLesser20{
+  margin-top:0;
+}
+
+.logoFooterImg{
+  max-width: 360px;
+  min-width: 360px;
+}
+
+.carousel-control-prev-icon{
+  background-color:rgb(33,37,41) !important;
+}
+
+.carousel-control-next-icon{
+  background-color:rgb(33,37,41) !important;
+}

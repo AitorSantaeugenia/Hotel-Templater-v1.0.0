@@ -1,0 +1,30 @@
+# Root gitignore for Hotel Templater (client + server)
+
+# Node modules
+/HotelTemplater_Client/node_modules/
+/HotelTemplater_Server/node_modules/
+
+# Builds / compiled output
+/HotelTemplater_Client/build/
+/HotelTemplater_Server/dist/
+/HotelTemplater_Server/build/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Environment files (real secrets) – keep only *.env.example in git
+**/.env
+**/.env.local
+**/.env.development
+**/.env.test
+**/.env.production
+**/.env.*.local
+

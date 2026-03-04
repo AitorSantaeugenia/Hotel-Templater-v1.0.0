@@ -1,0 +1,35 @@
+{
+  "name": "project-management-server-server",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "seed": "node seed.js",
+    "seed:inventory": "node seed.js",
+    "seed:availability": "node scripts/seedAvailability.js",
+    "seed:room-types": "node scripts/seedRoomTypes.js",
+    "backfill:room-types": "node scripts/backfillRoomTypes.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "bootstrap": "^5.1.1",
+    "cloudinary": "^1.41.3",
+    "cookie-parser": "^1.4.5",
+    "cors": "^2.8.5",
+    "date-fns": "^4.1.0",
+    "dotenv": "^10.0.0",
+    "express": "^4.17.1",
+    "express-jwt": "^6.1.0",
+    "jsonwebtoken": "^8.5.1",
+    "mongoose": "^5.13.4",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.3",
+    "multer-storage-cloudinary": "^4.0.0",
+    "react-bootstrap": "^1.6.4",
+    "stripe": "^20.4.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.12"
+  }
+}

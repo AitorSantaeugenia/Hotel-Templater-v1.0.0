@@ -1,0 +1,128 @@
+/* Classes for Carousel */
+.image__Carousel{
+	height:100% !important;
+	width:100% !important;
+
+}
+.carousel-item {
+	height: 700px;
+  }
+  
+  
+  .sr-only{
+	display:none;
+  }
+  .bgBackColor{
+	background-color: rgba(240, 248, 255, 0.425);
+	color:black !important;
+}
+
+.bold{
+	font-weight: bold;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* react-responsive-carousel overrides for home hero */
+.background__Carousel {
+  width: 100%;
+  height: 100%;
+}
+
+.background__Carousel .carousel .control-arrow {
+  opacity: 0.9;
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  top: 50%;
+  margin-top: -24px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.5) !important;
+  transition: opacity 0.25s ease, background 0.25s ease;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  left: 12px;
+}
+
+.background__Carousel .carousel .control-next.control-arrow {
+  left: auto;
+  right: 12px;
+}
+
+.background__Carousel .carousel .control-arrow::before {
+  border-top-color: transparent;
+  border-bottom-color: transparent;
+}
+
+.background__Carousel .carousel .control-arrow:hover {
+  opacity: 1;
+  background: rgba(0, 0, 0, 0.7) !important;
+}
+
+.background__Carousel .carousel .control-dots {
+  bottom: 1.25rem;
+  margin: 0;
+}
+
+.background__Carousel .carousel .control-dots .dot {
+  width: 10px;
+  height: 10px;
+  margin: 0 5px;
+  background: rgba(255, 255, 255, 0.5);
+  border: 2px solid transparent;
+  transition: all 0.25s ease;
+}
+
+.background__Carousel .carousel .control-dots .dot.selected {
+  background: #e74c3c;
+  border-color: #fff;
+  transform: scale(1.15);
+}
+
+/* Hide arrows on small screens for cleaner mobile; keep dots for swipe feedback */
+@media (max-width: 768px) {
+  .background__Carousel .carousel .control-arrow {
+    display: none;
+  }
+
+  .background__Carousel .carousel .control-dots {
+    bottom: 0.75rem;
+  }
+
+  .background__Carousel .carousel .control-dots .dot {
+    width: 8px;
+    height: 8px;
+    margin: 0 4px;
+  }
+}
